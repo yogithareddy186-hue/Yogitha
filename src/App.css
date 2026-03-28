@@ -1,0 +1,85 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.login-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background: #4facfe;
+  border: none;
+  color: white;
+}
+
+.header {
+  background: #4facfe;
+  color: white;
+  padding: 20px;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+.controls input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.subject-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail-page {
+  padding: 20px;
+}
+
+.back-btn {
+  margin-bottom: 20px;
+}
+
+.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark .subject-card {
+  background: #2c2c2c;
+}
